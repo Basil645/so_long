@@ -12,7 +12,7 @@ all: $(NAME)
 
 $(NAME): $(OBJS) $(LIBFT) $(GET_NEXT_LINE)
 	ar rcs $(NAME) $(OBJS)
-	cc $(CFLAGS) $(SRCS) -o $(NAME) -lmlx -lXext -lX11 $(GET_NEXT_LINE) $(LIBFT)
+	cc $(CFLAGS) $(SRCS) -o $(NAME) mlx/libmlx_Linux.a -lXext -lX11 $(GET_NEXT_LINE) $(LIBFT)
 
 $(LIBFT):
 	make -C libft

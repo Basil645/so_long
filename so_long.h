@@ -6,11 +6,11 @@
 /*   By: bahmad <marvin@42.fr>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 14:40:46 by bahmad            #+#    #+#             */
-/*   Updated: 2025/10/14 14:40:50 by bahmad           ###   ########.fr       */
+/*   Updated: 2026/03/15 14:35:43 by bahmad           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <mlx.h>
+#include "mlx/mlx.h"
 #include "libft/libft.h"
 #include "get_next_line/get_next_line.h"
 #include <unistd.h>
